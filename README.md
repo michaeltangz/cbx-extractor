@@ -10,4 +10,6 @@ Extract embedded images from Excel workbooks and OCR shipping-carton labels.
 
 ## Usage
     python extract_excel_images.py data
-    python ocr_images.py --help
+    python ocr_images.py data/my_workbook_images
+
+OCR results are appended to `<folder>/combined_carton_info.csv`, and each run writes an `ocr_run_report.csv` alongside it.
