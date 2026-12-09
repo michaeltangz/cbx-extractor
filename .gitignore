@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.DS_Store
+# source workbooks, extracted images and OCR output stay local
+data/*
+!data/.gitkeep
